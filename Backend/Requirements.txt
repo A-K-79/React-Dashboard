@@ -1,0 +1,16 @@
+#Core Django
+django==4.2.0
+djangorestframework==3.14.0
+django-cors-headers==4.0.0
+
+#database
+psycopg2[binary]
+
+#Environment variables
+python-decouple==3.8
+
+#production server
+gunicorn==20.1.0
+
+#for file handling
+pillow
